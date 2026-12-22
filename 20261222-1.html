@@ -1,1 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="如何選擇和使用過濾產品？整理化學相容性、有效過濾面積、孔徑、通量、滯留體積、表面張力、溶出物與化合物吸附等選購重點，以及注射式濾器操作步驟。">
+  <title>如何選擇和使用過濾產品｜XIPAI Newsletter</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: #333;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+    .newsletter {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 34px 24px 60px;
+    }
+    .article-title {
+      color: #17365d;
+      font-size: clamp(28px, 4vw, 36px);
+      line-height: 1.45;
+      font-weight: 800;
+      margin: 0 0 26px;
+      padding-bottom: 18px;
+      border-bottom: 3px solid #2878b9;
+    }
+    h2 {
+      color: #17365d;
+      font-size: 23px;
+      line-height: 1.5;
+      margin: 34px 0 14px;
+      padding-left: 13px;
+      border-left: 5px solid #2878b9;
+    }
+    h3 {
+      color: #245987;
+      font-size: 18px;
+      margin: 22px 0 8px;
+    }
+    p { margin: 10px 0 14px; }
+    .summary {
+      background: #f1f6fa;
+      border: 1px solid #d7e5f0;
+      border-radius: 8px;
+      padding: 20px 22px;
+      margin: 20px 0 28px;
+    }
+    .summary-title {
+      color: #17365d;
+      font-size: 19px;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+    .image-note {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: #f8fafc;
+      border: 1px dashed #9eb5c9;
+      border-radius: 8px;
+      padding: 14px;
+      margin: 20px 0 26px;
+    }
+    .image-placeholder {
+      min-height: 104px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      color: #49647c;
+      background: linear-gradient(135deg, #e8f0f6, #f7fafc);
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .image-note strong { color: #17365d; }
+    .image-note p { margin: 4px 0; font-size: 14px; }
+    .image-caption { color: #667788; font-size: 13px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 22px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid #d5dee7;
+      padding: 11px 13px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: #17365d;
+      background: #eaf1f7;
+      font-weight: 800;
+    }
+    tr:nth-child(even) td { background: #fafcfd; }
+    .tip {
+      background: #f5f9fc;
+      border-left: 4px solid #2878b9;
+      padding: 11px 15px;
+      margin: 12px 0 18px;
+    }
+    .steps { padding-left: 24px; }
+    .steps li { margin: 9px 0; padding-left: 4px; }
+    .closing {
+      background: #f1f6fa;
+      border-radius: 8px;
+      padding: 19px 22px;
+      margin-top: 20px;
+      color: #263f56;
+      font-weight: 600;
+    }
+    .photo-guide {
+      border: 1px solid #d9e2ea;
+      border-radius: 8px;
+      padding: 17px 20px;
+      margin: 14px 0;
+    }
+    .photo-guide h3 { margin-top: 0; }
+    .photo-guide ul { margin: 8px 0 0; padding-left: 22px; }
+    .footer {
+      border-top: 1px solid #d9e2ea;
+      margin-top: 42px;
+      padding-top: 18px;
+      text-align: center;
+      color: #718096;
+      font-size: 13px;
+    }
+    @media (max-width: 620px) {
+      .newsletter { padding: 24px 16px 42px; }
+      .image-note { grid-template-columns: 1fr; }
+      .image-placeholder { min-height: 130px; }
+      table { font-size: 14px; }
+      th, td { padding: 9px; }
+    }
+  </style>
+</head>
+<body>
+<main class="newsletter">
+  <article>
+    <h1 class="article-title">如何選擇和使用過濾產品？掌握 8 大關鍵，提升 HPLC 分析品質</h1>
 
+    <div class="summary">
+      <p class="summary-title">核心摘要</p>
+      <p>在 HPLC（高效液相層析）分析中，樣品過濾是重要的前處理步驟。選擇合適的濾膜材質、孔徑與規格，有助於去除顆粒物、降低色譜柱及系統堵塞風險。除了過濾效率，也應評估化學相容性、滯留體積、溶出物及待測化合物吸附等因素，避免過濾步驟影響分析結果。本篇整理過濾產品選擇的 8 大關鍵，以及注射式濾器的操作注意事項。</p>
+    </div>
+
+    <div class="image-note">
+      <div class="image-placeholder">主視覺配圖建議<br>注射式濾器與樣品瓶</div>
+      <div>
+        <strong>建議圖片 1｜文章主視覺</strong>
+        <p>以實驗室人員使用注射式濾器過濾樣品的近拍照片為主，畫面可包含注射器、針頭式濾器及樣品瓶。</p>
+        <p class="image-caption">圖片替代文字（ALT）：實驗室使用注射式濾器進行 HPLC 樣品過濾。</p>
+      </div>
+    </div>
+
+    <h2>一、如何選擇合適的過濾產品（8 大評估維度）</h2>
+    <p>不同樣品組成與分析條件，會影響濾膜的選擇。選購時建議從以下 8 個面向進行評估：</p>
+
+    <h3>1. 化學溶劑耐受性（Chemical Compatibility）</h3>
+    <p>選擇過濾產品時，首先應考量濾膜材質與樣品溶劑之間的化學相容性。不同材質對有機溶劑、酸、鹼及水溶液的耐受程度不同。若材質不適合，可能造成濾膜膨潤、變形或溶解，進而影響過濾效果與分析結果。</p>
+    <div class="tip"><strong>選購建議：</strong>依樣品溶劑組成及化學性質，確認濾膜與外殼材料的相容性。</div>
+
+    <h3>2. 有效過濾面積（Effective Filtration Area）</h3>
+    <p>在其他條件相近且樣品負載相同的情況下，有效過濾面積越大，通常可容納較多顆粒物，並有助於延長使用時間、降低堵塞機率。</p>
+    <div class="tip"><strong>選購建議：</strong>依樣品量、顆粒物含量及過濾需求選擇適當規格。</div>
+
+    <h3>3. 孔徑選擇（Pore Size Selection）</h3>
+    <p>濾膜孔徑會影響顆粒物截留效果，以及後續色譜分析系統的保護程度。可參考色譜柱填料粒徑選擇過濾孔徑：</p>
+    <table>
+      <thead><tr><th>色譜柱填料粒徑</th><th>建議過濾孔徑</th></tr></thead>
+      <tbody>
+        <tr><td>3 μm 或以下</td><td><strong>0.22 μm</strong></td></tr>
+        <tr><td>大於 3 μm</td><td><strong>0.45 μm</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="tip"><strong>選購建議：</strong>上述為一般選擇參考，實際孔徑仍應依色譜柱、儀器及分析方法要求確認。</div>
+
+    <div class="image-note">
+      <div class="image-placeholder">孔徑比較配圖<br>0.22 μm / 0.45 μm</div>
+      <div>
+        <strong>建議圖片 2｜濾膜孔徑比較示意圖</strong>
+        <p>可用簡單剖面示意圖呈現不同孔徑的濾膜結構，搭配 0.22 μm 與 0.45 μm 標示，協助讀者理解孔徑差異。</p>
+        <p class="image-caption">圖片替代文字（ALT）：0.22 微米與 0.45 微米濾膜孔徑選擇示意。</p>
+      </div>
+    </div>
+
+    <h3>4. 通量與流速（Throughput &amp; Flow Rate）</h3>
+    <p>濾膜材質、孔徑、有效過濾面積及樣品黏度，都可能影響液體通過濾膜的速度。懸浮微粒較多或黏度較高的樣品，可能增加過濾阻力並降低流速。</p>
+    <div class="tip"><strong>選購建議：</strong>根據樣品特性、過濾時間及實驗需求，選擇符合通量與流速要求的產品。</div>
+
+    <h3>5. 滯留體積（Hold-up Volume）</h3>
+    <p>滯留體積是指過濾後殘留在濾膜及濾器內部、無法完全回收的液體體積。對於樣品量有限或待測物濃度較低的分析，過大的滯留體積可能造成樣品損失。</p>
+    <div class="tip"><strong>選購建議：</strong>珍貴樣品或有限體積樣品，可優先評估低滯留體積的過濾產品。</div>
+
+    <h3>6. 表面張力與潤濕性（Surface Tension &amp; Wettability）</h3>
+    <p>樣品溶液的親水性或疏水性，會影響液體與濾膜表面的接觸及潤濕能力。若濾膜材質與樣品不相容，可能導致潤濕不完全、過濾阻力增加或流速下降。</p>
+    <div class="tip"><strong>選購建議：</strong>依溶液的親水性、疏水性及溶劑組成，選擇適合的濾膜材質。</div>
+
+    <h3>7. 溶出物（Extractables）</h3>
+    <p>濾膜及濾器中的溶出物，可能來自膜片、外殼材料、聚合物樹脂、制孔劑或製造過程中引入的成分。樣品與濾器接觸時，相關物質可能因溶解、化學作用或擴散進入濾液，造成分析干擾。</p>
+    <p>溶出情況可能受到材料性質、溶劑種類與濃度、溫度及接觸時間等因素影響。</p>
+    <div class="tip"><strong>使用建議：</strong>確認材料相容性及產品相關資料。若樣品量允許，可依產品規格與方法驗證結果，先棄去前 3–5 mL 濾液作為沖洗液，以降低初始沖洗階段可能帶出的溶出物。</div>
+
+    <h3>8. 化合物吸附（Compound Adsorption）</h3>
+    <p>過濾過程中，待測化合物可能吸附於濾膜表面，造成樣品中待測物濃度下降。此現象對低濃度分析、微量分析及定量分析尤其重要，可能影響結果的準確性與再現性。</p>
+    <div class="tip"><strong>選購建議：</strong>依待測化合物的極性與化學性質選擇濾膜，並比較過濾前後的回收率；必要時進行方法驗證，確認過濾步驟不會造成明顯的待測物損失。</div>
+
+    <h2>二、注射式濾器使用說明與注意事項</h2>
+    <p>選擇合適的過濾產品後，正確操作同樣重要。以下為注射式濾器的基本操作流程：</p>
+    <ol class="steps">
+      <li><strong>預先抽取空氣：</strong>使用注射器抽取溶液前，先抽取約 1 mL 空氣，有助於後續排出濾器內殘留液體。</li>
+      <li><strong>抽取待過濾樣品：</strong>使用注射器抽取適量待過濾液，並將注射器與濾器連接。</li>
+      <li><strong>確認接頭密合：</strong>旋緊 Luer 接頭，確保注射器與濾器連接緊密，避免操作過程中漏液。</li>
+      <li><strong>收集過濾液：</strong>將濾液注入乾淨的收集瓶中，過濾完成後卸下濾器。</li>
+      <li><strong>降低樣品殘留：</strong>可再次推入空氣，將濾器內部殘留液體排出，以減少樣品損失。</li>
+    </ol>
+    <div class="tip">
+      <strong>操作注意事項</strong>
+      <ul>
+        <li>建議使用容量 10 mL 以下的注射器操作。</li>
+        <li>避免施加過大的推送壓力。</li>
+        <li>確認濾器最大耐壓規格，避免超壓造成濾器破裂或接頭脫落。</li>
+        <li>實際操作應依產品規格及製造商使用說明進行。</li>
+      </ul>
+    </div>
+
+    <div class="image-note">
+      <div class="image-placeholder">操作流程配圖<br>注射器 → 濾器 → 收集瓶</div>
+      <div>
+        <strong>建議圖片 3｜注射式濾器操作流程</strong>
+        <p>以三步驟照片或線稿呈現注射器連接濾器、推送樣品及收集濾液的操作方式。可在圖中標示 Luer 接頭與收集瓶。</p>
+        <p class="image-caption">圖片替代文字（ALT）：注射式濾器連接注射器並將樣品過濾至收集瓶的操作流程。</p>
+      </div>
+    </div>
+
+    <h2>三、過濾產品選購重點整理</h2>
+    <table>
+      <thead><tr><th>評估項目</th><th>選擇重點</th></tr></thead>
+      <tbody>
+        <tr><td>樣品溶劑</td><td>確認濾膜及外殼材料的化學相容性</td></tr>
+        <tr><td>色譜柱填料</td><td>選擇適當過濾孔徑</td></tr>
+        <tr><td>樣品體積</td><td>評估有效過濾面積及滯留體積</td></tr>
+        <tr><td>樣品性質</td><td>考量親水性、疏水性及黏度</td></tr>
+        <tr><td>分析物特性</td><td>評估化合物吸附及回收率</td></tr>
+        <tr><td>分析準確性</td><td>確認溶出物是否造成分析干擾</td></tr>
+        <tr><td>操作需求</td><td>考量通量、流速及耐壓規格</td></tr>
+      </tbody>
+    </table>
+
+    <h2>四、配圖建議與版面配置</h2>
+    <p>為延續 Newsletter 的專業技術文章風格，建議採用「主視覺 1 張＋段落示意圖 2 張」的配置。圖片以乾淨的實驗室情境、白色或淺藍色背景為主，並避免過度裝飾。</p>
+    <div class="photo-guide">
+      <h3>配圖 1｜文章主視覺</h3>
+      <ul>
+        <li>主題：注射式濾器、注射器與樣品瓶的實驗室情境。</li>
+        <li>建議位置：文章標題及核心摘要之後。</li>
+        <li>建議比例：16:9 橫式。</li>
+        <li>圖片搜尋關鍵字：syringe filter HPLC sample preparation laboratory。</li>
+      </ul>
+    </div>
+    <div class="photo-guide">
+      <h3>配圖 2｜濾膜孔徑與材質</h3>
+      <ul>
+        <li>主題：濾膜微觀結構、孔徑比較或不同材質濾膜產品排列。</li>
+        <li>建議位置：第一節「孔徑選擇」之後。</li>
+        <li>建議比例：4:3 或 16:9。</li>
+        <li>圖片搜尋關鍵字：membrane filter pore size 0.22 0.45 micron。</li>
+      </ul>
+    </div>
+    <div class="photo-guide">
+      <h3>配圖 3｜注射式濾器操作流程</h3>
+      <ul>
+        <li>主題：注射器、濾器及收集瓶的連接與過濾步驟。</li>
+        <li>建議位置：第二節操作說明附近。</li>
+        <li>建議比例：16:9 橫式流程圖。</li>
+        <li>圖片搜尋關鍵字：syringe filter filtration procedure HPLC。</li>
+      </ul>
+    </div>
+
+    <h2>五、結語</h2>
+    <div class="closing">
+      在 HPLC 分析流程中，過濾不只是去除顆粒物的步驟，更是影響樣品回收率、分析準確性及色譜柱使用壽命的重要環節。從濾膜材質、孔徑、化學相容性，到溶出物與化合物吸附，每一項因素都值得納入評估。選擇適合的過濾產品，搭配正確的操作方式，才能有效降低分析干擾，提升實驗室檢測品質與工作效率。
+    </div>
+
+    <p style="margin-top:28px;"><strong>XIPAI｜專業實驗室耗材與樣品前處理解決方案</strong><br>歡迎洽詢過濾產品規格、濾膜材質及應用建議，依據您的樣品特性與分析需求，評估合適的過濾方案。</p>
+
+    <footer class="footer">XIPAI Newsletter｜實驗室分析與樣品前處理技術資訊</footer>
+  </article>
+</main>
+</body>
+</html>
